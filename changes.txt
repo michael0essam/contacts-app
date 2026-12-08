@@ -1857,3 +1857,4 @@ INSERT INTO contacts (id, name, company, card1, card2, phone) VALUES ('292011926
 
 
 UPDATE contacts SET name='وائل عادل حسين', company='MetLife', card1='6461500000', card2='3966', phone='01015295353' WHERE id=28411102602876
+

@@ -1860,3 +1860,5 @@ UPDATE contacts SET name='وائل عادل حسين', company='MetLife', card1=
 
 
 
+
+UPDATE contacts SET name='نصير خورشيد محمد', company='MetLife', card1='6394100001', card2='40237228', phone='01100281621' WHERE id=28405072602035
